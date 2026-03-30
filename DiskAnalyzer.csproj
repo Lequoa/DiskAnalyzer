@@ -1,0 +1,19 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+	<AllowUnsafeBlocks>false</AllowUnsafeBlocks>
+	<Optimize>false</Optimize>
+	<Description>CLI tool to analyze disk usage and identify the files consuming 80% of space.</Description>
+	<StartupObject>DiskAnalyzer.Program</StartupObject>
+	<ApplicationIcon>disk-analyzer.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="disk-analyzer.ico" />
+  </ItemGroup>
+
+</Project>
